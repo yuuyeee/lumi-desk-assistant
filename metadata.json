@@ -1,0 +1,6 @@
+{
+  "name": "LumiDesk 智能桌面助手 — DeepSeek 云端语音版",
+  "description": "面向电脑桌面的智能AI情感交互助手，支持 DeepSeek 对话、定时提醒、虚拟形象表情动作、蓝牙音箱按键唤醒，以及固定走 DeepSeek 云端 API 的语音识别与语音合成。",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
